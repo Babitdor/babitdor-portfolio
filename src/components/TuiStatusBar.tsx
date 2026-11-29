@@ -32,7 +32,7 @@ export default function TuiStatusBar() {
 
   const onHome = pathname === '/';
   const onCase = pathname.startsWith('/work/');
-  const activeIndex = onCase ? 3 : onHome ? stage : -1;
+  const activeIndex = onCase ? STAGE_IDS.indexOf('projects') : onHome ? stage : -1;
   const activeId = STAGE_IDS[activeIndex] as StageId | undefined;
 
   const pathLabel = onCase

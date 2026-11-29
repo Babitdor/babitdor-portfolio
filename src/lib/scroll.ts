@@ -11,7 +11,7 @@ import type Lenis from 'lenis';
  * scroll.
  */
 
-export const STAGE_IDS = ['home', 'about', 'skills', 'projects', 'contact'] as const;
+export const STAGE_IDS = ['home', 'about', 'skills', 'approach', 'projects', 'contact'] as const;
 export type StageId = (typeof STAGE_IDS)[number];
 export const STAGE_COUNT = STAGE_IDS.length;
 
@@ -19,6 +19,7 @@ export const STAGE_LABELS: Record<StageId, string> = {
   home: 'HOME',
   about: 'ABOUT',
   skills: 'SKILLS',
+  approach: 'APPROACH',
   projects: 'PROJECTS',
   contact: 'CONTACT',
 };
@@ -28,6 +29,7 @@ export const STAGE_COMMANDS: Record<StageId, string> = {
   home: 'whoami',
   about: 'cat about.md',
   skills: 'ls -la stack/',
+  approach: 'cat approach.md',
   projects: 'ls work/',
   contact: 'ssh babit@portfolio',
 };
