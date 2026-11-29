@@ -13,7 +13,7 @@ export default function Projects() {
     <section id="projects" className="tuiSection" aria-labelledby="projects-title">
       <div className="tuiSection__inner tuiSection__inner--wide">
         <SectionHead
-          index="04"
+          index="05"
           id="projects-title"
           title="Work that runs."
           note="Eight builds, from a master's thesis to open-source tools. Each one opens its own record."

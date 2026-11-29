@@ -54,7 +54,7 @@ export default function Contact() {
     <section id="contact" className="tuiSection" aria-labelledby="contact-title">
       <div className="tuiSection__inner">
         <SectionHead
-          index="05"
+          index="06"
           id="contact-title"
           title="Bring me the hard part."
           note="Open to research collaborations, production agent problems, and conversations about what breaks after the demo."
