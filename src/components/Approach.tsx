@@ -56,12 +56,15 @@ export default function Approach() {
   const onHangEnter = useCallback((e: React.PointerEvent<HTMLDivElement>) => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const hang = e.currentTarget;
-    const anims = hang.getAnimations();
-    if (anims.some((a) => a.animationName === '' && a.playState === 'running')) return;
-    hang.animate(
+    if (hang.dataset.pushing === '1') return;
+    hang.dataset.pushing = '1';
+    const anim = hang.animate(
       { rotate: ['0deg', '5deg', '-3.5deg', '2deg', '-1deg', '0deg'] },
       { duration: 1600, easing: 'cubic-bezier(0.16, 1, 0.3, 1)', composite: 'add' },
     );
+    anim.onfinish = () => {
+      delete hang.dataset.pushing;
+    };
   }, []);
 
   return (
